@@ -4,11 +4,11 @@
 
 | B | I | N | G | O |
 |---|---|---|---|---|
-|11 |16 |38 |47 |67 |
-|2 |29 |33 |54 |71 |
-|6 |21 |FREE |52 |69 |
-|12 |25 |44 |51 |75 |
-|5 |20 |32 |57 |73 |
+|<input type="checkbox">11 |<input type="checkbox">16 |<input type="checkbox">38 |<input type="checkbox">47 |<input type="checkbox">67 |
+|<input type="checkbox">2 |<input type="checkbox">29 |<input type="checkbox">33 |<input type="checkbox">54 |<input type="checkbox">71 |
+|<input type="checkbox">6 |<input type="checkbox">21 |<input type="checkbox" checked>FREE |<input type="checkbox">52 |<input type="checkbox">69 |
+|<input type="checkbox">12 |<input type="checkbox">25 |<input type="checkbox">44 |<input type="checkbox">51 |<input type="checkbox">75 |
+|<input type="checkbox">5 |<input type="checkbox">20 |<input type="checkbox">32 |<input type="checkbox">57 |<input type="checkbox">73 |
 
 
 </details>
